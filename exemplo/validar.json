@@ -1,0 +1,19 @@
+{
+  "segredo": "whsec_exemplo_683_troque_pelo_seu",
+  "assinatura": "t=1766000000,v1=afdaf9f59c3a95f4f130ac217a922adcb589556e9b5406141213d545da7b32a5",
+  "payload": {
+    "chave_idempotencia": "idem-evt_001",
+    "criado_em": "2026-12-15T13:00:00-03:00",
+    "dados": {
+      "cliente": "Marina Exemplo",
+      "moeda": "BRL",
+      "pagamento_id": "pag_9f27",
+      "valor_centavos": 14990
+    },
+    "id": "evt_001",
+    "tipo": "pagamento.aprovado"
+  },
+  "agora": 1766000060,
+  "tolerancia_s": 300,
+  "chaves_vistas": []
+}
