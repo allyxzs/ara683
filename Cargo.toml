@@ -1,0 +1,18 @@
+[package]
+name = "ara683"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 683 Simulador de Webhooks — webhooks de mentira para testar sem esperar o real, local e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara683"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara683"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
